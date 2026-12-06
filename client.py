@@ -3,11 +3,11 @@ import socket
 import os
 import struct
 
-SERVER_IP = "10.13.1.5"
+SERVER_IP = "0.0.0.0"
 PORT = 5001
 BUFFER_SIZE = 4096
 
-FILE_PATH = "file.txt"
+FILE_PATH = "example.pdf"
 
 
 def send_file():
